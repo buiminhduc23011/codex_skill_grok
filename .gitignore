@@ -1,0 +1,23 @@
+# Claude Code local settings (per-machine, should not be shared)
+.claude/settings.local.json
+
+# Codex review runtime artifacts
+.codex-review/
+
+# Node
+node_modules/
+*.tgz
+
+# Install manifest
+.codex-skill-install.json
+
+# macOS
+.DS_Store
+.gitnexus
+
+# Working documents (project-level, not shipped)
+SESSION_SUMMARY.md
+PROGRESS_REPORT.md
+FINAL_REPORT.md
+IMPROVEMENT_PLAN.md
+docs/superpowers/

@@ -1,0 +1,17 @@
+{
+  "name": "codex-skill-grok",
+  "version": "5.0.0-grok.1",
+  "description": "Install codex-review skills for Grok CLI (fork of lploc94/codex_skill)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "codex-skill": "./bin/codex-skill.js"
+  },
+  "files": [
+    "bin/",
+    "skill-packs/"
+  ]
+}
